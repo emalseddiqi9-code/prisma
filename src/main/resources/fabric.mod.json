@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "prisma",
+  "version": "1.0.0",
+  "name": "Prisma",
+  "description": "Modernes Menü mit Farbthemen und Effekten, dazu HUD-Module (Totem-Zähler, Potion-Timer, Koordinaten). Öffnen mit Rechte Shift oder /prisma.",
+  "authors": [],
+  "license": "All Rights Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.prisma.Prisma"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
